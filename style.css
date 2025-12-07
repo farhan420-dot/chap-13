@@ -1,0 +1,61 @@
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #e8e8e8;
+}
+
+/* TOP TITLE */
+.title-box {
+    margin-top: 20px;
+}
+
+.title-box h1 {
+    font-size: 55px;
+    letter-spacing: 6px;
+    margin: 0;
+}
+
+.sub {
+    margin-top: -8px;
+    font-size: 18px;
+    letter-spacing: 4px;
+}
+
+/* NAV MENU */
+.menu ul {
+    list-style: none;
+    margin: 25px 0 0 0;
+    padding: 0;
+    background: #111;
+    display: flex;
+    justify-content: center;
+}
+
+.menu li {
+    padding: 14px 35px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.menu li:hover {
+    background: #333;
+}
+
+/* MAIN IMAGE */
+.hero img {
+    margin-top: 25px;
+    width: 75%;
+    border: 6px solid #000;
+}
+
+/* PARAGRAPH */
+.info {
+    width: 70%;
+    margin: 25px auto;
+    background: white;
+    padding: 25px;
+    border: 1px solid #ccc;
+}
